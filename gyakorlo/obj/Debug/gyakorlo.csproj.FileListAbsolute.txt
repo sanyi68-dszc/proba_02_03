@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\bin\Debug\gyakorlo.exe.config
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\bin\Debug\gyakorlo.exe
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\bin\Debug\gyakorlo.pdb
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\obj\Debug\gyakorlo.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\obj\Debug\gyakorlo.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\obj\Debug\gyakorlo.exe
+C:\Users\tanulo\source\repos\gyakorlo\gyakorlo\obj\Debug\gyakorlo.pdb

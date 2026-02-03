@@ -1,0 +1,6 @@
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\bin\Debug\gyak4.exe.config
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\bin\Debug\gyak4.exe
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\bin\Debug\gyak4.pdb
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\obj\Debug\gyak4.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\obj\Debug\gyak4.exe
+C:\Users\tanulo\source\repos\gyakorlo\gyak4\obj\Debug\gyak4.pdb
